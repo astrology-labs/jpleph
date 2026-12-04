@@ -1,12 +1,12 @@
 # jpleph: Go Library for JPL DE Ephemerides
 
-[![GoDoc](https://godoc.org/github.com/mshafiee/jpleph?status.svg)](https://pkg.go.dev/github.com/mshafiee/jpleph) [![License](https://img.shields.io/badge/License-GPLv2%20or%20later-blue.svg)](https://www.gnu.org/licenses/gpl-2.0-standalone.html)
+[![GoDoc](https://godoc.org/github.com/astrology-labs/jpleph?status.svg)](https://pkg.go.dev/github.com/astrology-labs/jpleph) [![License](https://img.shields.io/badge/License-GPLv2%20or%20later-blue.svg)](https://www.gnu.org/licenses/gpl-2.0-standalone.html)
 
 *Last updated: 2025 January 30.*
 
 jpleph is a pure Go library designed to access, read, and compute positions and velocities from JPL Development Ephemeris (DE) binary files. Built for platform-independence and efficiency, the library automatically handles both little-endian and big-endian data formats, making it straightforward to integrate JPL’s high-precision solar system ephemerides into your Go applications.
 
-**Repository:** [https://github.com/mshafiee/jpleph](https://github.com/mshafiee/jpleph)
+**Repository:** [https://github.com/astrology-labs/jpleph](https://github.com/astrology-labs/jpleph)
 
 ## Table of Contents
 
@@ -33,7 +33,7 @@ jpleph is a pure Go library designed to access, read, and compute positions and 
 To install the `jpleph` Go library, use `go get`:
 
 ```bash
-go get github.com/mshafiee/jpleph
+go get github.com/astrology-labs/jpleph
 ```
 
 Ensure that Go is installed and your `GOPATH` and `PATH` environment variables are set correctly.
@@ -52,7 +52,7 @@ import (
 	"log"
 	"errors"
 
-	"github.com/mshafiee/jpleph"
+	"github.com/astrology-labs/jpleph"
 )
 
 func main() {
@@ -290,7 +290,7 @@ For applications requiring the highest possible accuracy, especially in modern a
 
 ## [Contributing](#contributing)
 
-Contributions are welcome! Please feel free to submit issues, feature requests, or pull requests via the [repository](https://github.com/mshafiee/jpleph). For pull requests, please ensure your code adheres to Go coding standards and includes appropriate tests.
+Contributions are welcome! Please feel free to submit issues, feature requests, or pull requests via the [repository](https://github.com/astrology-labs/jpleph). For pull requests, please ensure your code adheres to Go coding standards and includes appropriate tests.
 
 ## [License](#license)
 
