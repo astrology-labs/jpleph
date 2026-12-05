@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/mshafiee/jpleph"
+	"github.com/astrology-labs/jpleph"
 )
 
 const nMasses = 16

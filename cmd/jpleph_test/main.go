@@ -31,7 +31,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/mshafiee/jpleph"
+	"github.com/astrology-labs/jpleph"
 )
 
 // printResult is a helper function to format and print position results.
